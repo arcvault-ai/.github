@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=6366F1,22D3EE&height=220&section=header&text=ArcVault%20AI&fontSize=58&fontColor=ffffff&animation=fadeIn&desc=Intelligent%20Knowledge%20Infrastructure&descSize=20&descAlignY=67&fontAlignY=42)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=220&section=header&text=ArcVault%20AI&fontSize=58&fontColor=ffffff&animation=fadeIn&desc=Intelligent%20Knowledge%20Infrastructure&descSize=20&descAlignY=67&fontAlignY=42)
 
 <img src="./logo.svg" width="90" height="90" alt="ArcVault AI Logo"/>
 
@@ -123,6 +123,6 @@ No more digging through shared drives. No more pinging the one person who knows.
 
 <br/>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=6366F1,22D3EE&height=100&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:22D3EE&height=100&section=footer)
 
 </div>
