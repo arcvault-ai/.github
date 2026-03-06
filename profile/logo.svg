@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="gradGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.25"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="100" fill="#0F172A"/>
+
+  <!-- Subtle inner glow ring -->
+  <circle cx="100" cy="100" r="88" fill="none" stroke="url(#grad)" stroke-width="1" opacity="0.3"/>
+
+  <!-- Arc — the "Arc" in ArcVault (bold semicircle sweep) -->
+  <path d="M 30 108 A 70 70 0 0 1 170 108"
+        fill="none"
+        stroke="url(#grad)"
+        stroke-width="11"
+        stroke-linecap="round"
+        filter="url(#glow)"/>
+
+  <!-- Vault door — hexagonal outline -->
+  <polygon points="100,70 130,87 130,121 100,138 70,121 70,87"
+           fill="none"
+           stroke="url(#grad)"
+           stroke-width="5.5"
+           stroke-linejoin="round"/>
+
+  <!-- Vault wheel spokes (6) -->
+  <line x1="100" y1="104" x2="100" y2="75"  stroke="url(#grad)" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="100" y1="104" x2="126" y2="119" stroke="url(#grad)" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="100" y1="104" x2="126" y2="89"  stroke="url(#grad)" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="100" y1="104" x2="100" y2="133" stroke="url(#grad)" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="100" y1="104" x2="74"  y2="119" stroke="url(#grad)" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="100" y1="104" x2="74"  y2="89"  stroke="url(#grad)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Center hub (outer ring + inner fill) -->
+  <circle cx="100" cy="104" r="11" fill="url(#gradGlow)" stroke="url(#grad)" stroke-width="2.5"/>
+  <circle cx="100" cy="104" r="4.5" fill="url(#grad)" filter="url(#glow)"/>
+</svg>
